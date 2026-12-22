@@ -22,15 +22,16 @@ img{max-width:100%}
 .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
 
 /* hero */
-.hero{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;display:flex;align-items:flex-end}
-.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%}
-.hero picture img{object-fit:cover;object-position:center 55%}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,12,13,.15) 0%,rgba(12,12,13,0) 35%,rgba(12,12,13,.55) 70%,var(--bg) 100%)}
-.hero .wrap{position:relative;z-index:1;width:100%;padding-bottom:48px;text-shadow:0 1px 14px rgba(0,0,0,.65)}
+.hero{--h:min(66.667vw,86svh);position:relative;overflow:hidden}
+.hero picture,.hero picture img{position:absolute;top:0;left:0;width:100%;height:var(--h)}
+.hero picture img{object-fit:cover;object-position:center 62%}
+.hero::after{content:"";position:absolute;top:0;left:0;right:0;height:var(--h);background:linear-gradient(180deg,rgba(12,12,13,0) 0,rgba(12,12,13,0) calc(100% - 140px),rgba(12,12,13,.8) calc(100% - 35px),var(--bg) 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-top:calc(var(--h) - 35px);padding-bottom:48px;text-shadow:0 1px 14px rgba(0,0,0,.65)}
 @media (orientation:portrait) and (max-width:820px){
-  .hero picture img{height:70%}
-  .hero::after{background:linear-gradient(180deg,rgba(12,12,13,0) 0%,rgba(12,12,13,0) 42%,rgba(12,12,13,.7) 60%,var(--bg) 70%)}
-  .hero .wrap{padding-bottom:36px}
+  .hero{--h:100vw}
+  .hero picture img{object-position:center}
+  .hero::after{background:linear-gradient(180deg,rgba(12,12,13,0) 0,rgba(12,12,13,0) calc(100% - 150px),rgba(12,12,13,.75) calc(100% - 50px),var(--bg) 100%)}
+  .hero .wrap{padding-top:calc(var(--h) - 40px);padding-bottom:36px}
 }
 .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
 .hero .kicker{font-size:13px;font-weight:700;text-transform:none}
@@ -140,7 +141,7 @@ footer{padding:40px 0 60px;color:var(--mut);font-size:14px;text-align:center}
   <div class="wrap">
     <p class="kicker">BMW 340i F30 · B58 · RWD</p>
     <h1>Zołza</h1>
-    <p class="lead">Wygląda, jakby całej reszcie świata chciała spuścić wpie...<br>I właśnie szuka nowego właściciela.</p>
+    <p class="lead">Piękna dama o charakterze zgodnym z imieniem.<br>I właśnie szuka nowego właściciela.</p>
     <ul class="chips">
       <li><b>Stage 2</b> ~470&nbsp;KM / 600&nbsp;Nm</li>
       <li><b>101</b> tys. km</li>
@@ -168,7 +169,7 @@ footer{padding:40px 0 60px;color:var(--mut);font-size:14px;text-align:center}
   <div class="wrap">
     <p class="kicker">Szanowni Państwo</p>
     <h2>Poznajcie Zołzę</h2>
-    <p>Zołza nie dostała tego imienia dlatego, że robi właścicielowi nieładne niespodzianki. Dostała je, bo wygląda, jakby całej reszcie świata chciała spuścić wpie...</p>
+    <p>Zołza nie dostała tego imienia dlatego, że robi właścicielowi nieładne niespodzianki. Dostała je, bo jej charakteru nie da się lepiej ująć słowami. Piękna, nieco niesforna, daje radość z każdej jazdy i z całą pewnością nie ma z nią nudy.</p>
     <p>Jest niska, sztywna i bardzo responsywna na wszystkie polecenia, zarówno z kierownicy, jak i z pedałów.</p>
     <p>Zołza jest też panienką delikatnie ekskluzywną w zakresie kosztu zakupu. W zamian przyszłemu właścicielowi zapewni odpowiednio dobraną dozę rozrywki i przyjemności, w ilości wprost proporcjonalnej do ceny. Trzeba też przyznać, że nigdy nie żałowałem na nią pieniędzy, no ale jaka kobieta nie lubi dostawać prezentów. Dlatego w stosunku do serii zmian jest całkiem sporo.</p>
     <p class="ital">A teraz konkretnie, bo kultura wymaga.</p>
@@ -359,7 +360,6 @@ footer{padding:40px 0 60px;color:var(--mut);font-size:14px;text-align:center}
     <p class="kicker">Historia</p>
     <h2>Szkoda parkingowa (08.2026)</h2>
     <p class="sub">W sierpniu 2026&nbsp;r. auto miało szkodę parkingową: przytarty przedni zderzak i lewy błotnik, a na lusterku zostało kilka małych rysek. Miałem AC w wariancie z nowymi częściami z ASO, więc uznałem, że przy okazji tego zdarzenia warto skorzystać z ubezpieczenia. Naprawa w warsztacie autoryzowanym przez ubezpieczyciela, wszystkie części zostały kupione jako nowe w BMW.</p>
-    <p class="sub">Przed szkodą auto miało full front PPF. Po naprawie na zderzaku i błotniku folii nie ma i warto ją uzupełnić. Nie zrobiłem tego, bo naprawa była na przełomie października i listopada 2026&nbsp;r., a w międzyczasie kupiłem nowe auto i nie widziałem sensu dokładać kolejnych pieniędzy.</p>
     <div class="grid small" data-gal="szkoda" style="max-width:480px;grid-template-columns:1fr;grid-auto-rows:auto"><a href="img/l/szkoda-08-2026.jpg"><img src="img/s/szkoda-08-2026.jpg" width="640" height="480" alt="Szkoda parkingowa 08.2026, przed naprawą" loading="lazy" decoding="async"></a></div>
 
     <h2 style="margin-top:56px">Amerykańska przeszłość</h2>
@@ -395,7 +395,7 @@ footer{padding:40px 0 60px;color:var(--mut);font-size:14px;text-align:center}
   <div class="wrap">
     <p class="kicker">Stan</p>
     <h2>Wady</h2>
-    <p>Mała wgniotka na dachu i na drzwiach pasażera, drobne rysy na lakierze. Brak PPF na przednim zderzaku i lewym błotniku (po naprawie szkody parkingowej).</p>
+    <p>Mała wgniotka na dachu i na drzwiach pasażera, drobne rysy na lakierze.</p>
   </div>
 </section>
 
